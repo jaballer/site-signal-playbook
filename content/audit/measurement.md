@@ -8,6 +8,7 @@ signals:
   - internal-traffic
   - brand-list
   - search-pipeline
+  - automated-traffic
 checks:
   - check: Search Console setup
     how: Domain property, linked to GA4
@@ -39,4 +40,9 @@ checks:
     fail: Organic leads recorded as Direct or unknown
     plays:
       - measurement-foundations
+  - check: Bot traffic definition
+    how: Ask for the written definition and its owner, then list where bot rules run
+    fail: No written definition or owner, or a report that quotes one filtered number
+    plays:
+      - define-bot-traffic
 ---

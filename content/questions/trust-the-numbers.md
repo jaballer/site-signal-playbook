@@ -26,6 +26,8 @@ diagnostics:
   - numbers-look-wrong
 plays:
   - measurement-foundations
+related:
+  - real-traffic
 pages:
   - measurement
 ---
